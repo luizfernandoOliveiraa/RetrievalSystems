@@ -1,4 +1,4 @@
-# Assistente do Jornada de Dados (RAG com Self-Query)
+# Assistente Juridico TCE (RAG com Self-Query)
 Pipeline RAG completa: Ingestão, Consulta e Observabilidade
 
 Este projeto demonstra como construir um **pipeline completo de Recuperação e Geração (RAG)** usando:
